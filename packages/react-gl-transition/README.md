@@ -1,6 +1,6 @@
 # react-gl-transition
 
-a [React](https://facebook.github.io/react/) component to render a [GL Transition](https://gl-transitions.com) in [gl-react](https://github.com/gre/gl-react) **v6**.
+a [React](https://react.dev/) component to render a [GL Transition](https://gl-transitions.com) in [gl-react](https://github.com/gre/gl-react) **v6**.
 
 ## Usage example
 
