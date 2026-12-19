@@ -10,7 +10,7 @@
   "dependencies": {
     "gl": "^8.1.6",
     "gl-transition": "workspace:^",
-    "gl-transitions": "^3.6.0",
+    "gl-transitions": "^3.7.0",
     "jpeg-js": "^0.4.4",
     "pngjs": "^7.0.0"
   }

@@ -7,6 +7,6 @@
   },
   "dependencies": {
     "gl-transition-scripts": "workspace:^",
-    "gl-transitions": "^3.6.0"
+    "gl-transitions": "^3.7.0"
   }
 }
