@@ -43,10 +43,10 @@
     "react": ">=18"
   },
   "devDependencies": {
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "gl-react": "^6.0.0",
     "react": "^19.3.1",
-    "tsdown": "^0.23.10",
+    "tsdown": "^0.23.11",
     "typescript": "^6.0.3"
   },
   "repository": {
